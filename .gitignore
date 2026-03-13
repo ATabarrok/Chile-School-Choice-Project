@@ -1,0 +1,10 @@
+# Exclude compressed archives (raw data folders are tracked instead)
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dropbox metadata
+.dropbox
+desktop.ini
